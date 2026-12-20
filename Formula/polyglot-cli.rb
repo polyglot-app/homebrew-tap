@@ -1,7 +1,7 @@
 class PolyglotCli < Formula
   desc "Localization compiler CLI for ICU MessageFormat v2 and Project Fluent"
   homepage "https://polyglotstudio.app/"
-  version "0.6.0"
+  version "0.7.0"
   license "AGPL-3.0-or-later"
 
   livecheck do
@@ -12,14 +12,14 @@ class PolyglotCli < Formula
   on_macos do
     on_arm do
       url "https://downloads.polyglotstudio.app/v#{version}/polyglot-cli-#{version}-aarch64-apple-darwin-ce.tar.gz"
-      sha256 "9113211b0bef7f8883d4e6979b9ddd3b66f5cc85640a219cd1a660e279c5628a"
+      sha256 "e7031dc3525e77291dbcfc37211a1c8b8e1368c082f68c1d74e68692de16cebd"
     end
   end
 
   on_linux do
     on_intel do
       url "https://downloads.polyglotstudio.app/v#{version}/polyglot-#{version}-linux-x86_64-ce.tar.gz"
-      sha256 "d6d70c4857295c42734f746e8e9f7aa4d2277bec27752964502d0735b82ac068"
+      sha256 "29264240e6a45596f711d90ba75ad0670852b704ff7e055e555de45d7d5b5c25"
     end
   end
 
