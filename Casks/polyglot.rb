@@ -1,6 +1,6 @@
 cask "polyglot" do
-  version "0.7.0"
-  sha256 "63972862d755ef4b7aa53644657f6a3ce04508cd7eaf12d3ee6b62c09a127e06"
+  version "0.7.1"
+  sha256 "b85eff7011fd7caf17abdea9efb4e5e04dc14ca6e7662731f64d3423ae34417c"
 
   url "https://downloads.polyglotstudio.app/v#{version}/Polyglot-#{version}-aarch64-apple-darwin-ce.dmg"
   name "Polyglot"
