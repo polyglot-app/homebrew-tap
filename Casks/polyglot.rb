@@ -1,8 +1,8 @@
 cask "polyglot" do
-  version "0.8.1"
-  sha256 "775b3036d861f0f17b344d6fdd98e5a6b4498b9cc68347a7fe7f5fbca661f36c"
+  version "0.8.2"
+  sha256 "36b2bf85d883df56383d79ff4dbfa28e548ea9ba7f0a9ee00607b127f22fe0d5"
 
-  url "https://downloads.polyglotstudio.app/v#{version}/Polyglot-#{version}-aarch64-apple-darwin-ce.dmg"
+  url "https://downloads.polyglotstudio.app/v#{version}/Polyglot-#{version}-aarch64-apple-darwin-pro.dmg"
   name "Polyglot"
   desc "AI-assisted localization studio for ICU MessageFormat v2 and Fluent"
   homepage "https://polyglotstudio.app/"
